@@ -104,5 +104,6 @@ export const stack = {
 
 export const contact = {
   github: `https://github.com/${GITHUB_USER}`,
+  githubUser: GITHUB_USER,
   email: "siregi@proton.me",
 };
