@@ -117,8 +117,12 @@ a:focus-visible { outline: 1px solid var(--white); outline-offset: 4px; }
 .highlights li::before { content: "›"; position: absolute; left: 2px; color: var(--gray); font-family: var(--font-mono); }
 .more-link { margin: 20px 0 0; font-family: var(--font-mono); font-size: 12px; color: var(--gray); }
 
-.stack-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-.stack-group h3 { margin: 0; font-size: 14px; font-weight: 600; color: #ddd; }
+.stack-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.stack-group { position: relative; padding: 22px; border: 1px solid #222; background: rgba(8,8,8,.82); backdrop-filter: blur(6px); transition: border-color .25s ease, transform .25s ease; }
+.stack-group::before { content: ""; position: absolute; left: -1px; top: -1px; bottom: -1px; width: 1px; background: var(--white); transform: scaleY(0); transform-origin: top; transition: transform .35s ease; }
+.stack-group:hover { border-color: #444; transform: translateY(-2px); }
+.stack-group:hover::before { transform: scaleY(1); }
+.stack-group h3 { margin: 0; font-size: 16px; font-weight: 600; color: #eee; letter-spacing: -.01em; }
 .stack-group .tech-list { margin-top: 10px; }
 .project p { margin: 0; color: #aaa; font-size: 15px; }
 .tech-list { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 0; padding: 0; list-style: none; }
