@@ -9,7 +9,7 @@ const links = [
 export default function Navigation() {
   return (
     <header className="nav">
-      <a className="wordmark" href="#top" aria-label="Custódio — Home">custódio</a>
+      <a className="wordmark" href="#top" aria-label="Custódio — Home">Custódio</a>
       <nav aria-label="Primary navigation">
         {links.map(([label, href]) => (
           <a key={href} href={href}>{label}</a>

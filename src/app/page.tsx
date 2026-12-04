@@ -1,9 +1,12 @@
+import Background from "@/components/Background";
 import Navigation from "@/components/Navigation";
 import ProjectCard from "@/components/ProjectCard";
 import { contact, focusAreas, profile, projects, stack } from "@/data/portfolio";
 
 export default function Home() {
 	return (
+		<>
+		<Background />
 		<div className="page" id="top">
 			<Navigation />
 
@@ -111,5 +114,6 @@ export default function Home() {
 				<a href="#top">Back to top ↑</a>
 			</footer>
 		</div>
+		</>
 	);
 }
