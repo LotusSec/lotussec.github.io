@@ -13,7 +13,6 @@ export default function Background() {
   return (
     <div className="bg" aria-hidden="true">
       <div className="bg-grid" />
-      <div className="bg-scan" />
       <div className="bg-globe">
         <Globe />
       </div>

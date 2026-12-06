@@ -26,6 +26,20 @@ export default function Home() {
 						<a className="button button--primary" href="#projects">See projects</a>
 						<a className="button" href={contact.github} target="_blank" rel="noreferrer">GitHub ↗</a>
 					</div>
+					<dl className="hero-facts">
+						<div>
+							<dt>Focus</dt>
+							<dd>OSINT</dd>
+						</div>
+						<div>
+							<dt>Public tools</dt>
+							<dd>{String(projects.length).padStart(2, "0")}</dd>
+						</div>
+						<div>
+							<dt>Languages</dt>
+							<dd>Python · Lua</dd>
+						</div>
+					</dl>
 				</section>
 
 				<section className="section" id="about">
