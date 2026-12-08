@@ -1,4 +1,4 @@
-# Custódio — Personal Portfolio
+# LotusSec — Personal Portfolio
 
 A simple monochromatic Next.js portfolio.
 

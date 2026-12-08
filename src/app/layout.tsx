@@ -5,7 +5,7 @@ import "./globals.css";
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrains", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Custódio — Digital Investigator · OSINT",
+  title: "LotusSec — Digital Investigator · OSINT",
   description: "Digital investigator focused on OSINT, with experience in Python and Linux development.",
 };
 

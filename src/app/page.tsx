@@ -127,7 +127,7 @@ export default function Home() {
 			</main>
 
 			<footer className="footer">
-				<span>© 2026 Custódio</span>
+				<span>© 2026 LotusSec</span>
 				<a href="#top">Back to top ↑</a>
 			</footer>
 		</div>

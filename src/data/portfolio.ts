@@ -18,7 +18,7 @@ const GITHUB_USER = "LotusSec";
 const repo = (name: string) => `https://github.com/${GITHUB_USER}/${name}`;
 
 export const profile = {
-  name: "Custódio",
+  name: "LotusSec",
   role: "Digital Investigator · OSINT",
   location: "São Paulo, Brazil",
 };
