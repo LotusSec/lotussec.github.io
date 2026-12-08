@@ -25,4 +25,4 @@ Update shared portfolio information in `src/data/portfolio.ts`. Projects, focus 
 
 The site is exported as static files (`output: "export"` in `next.config.ts`) and published to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
 
-The repository must be named `kodiosec.github.io` so the site is served from the root URL: https://kodiosec.github.io
+The repository must be named `lotussec.github.io` so the site is served from the root URL: https://lotussec.github.io

@@ -14,7 +14,7 @@ export type FocusArea = {
   description: string;
 };
 
-const GITHUB_USER = "KodioSec";
+const GITHUB_USER = "LotusSec";
 const repo = (name: string) => `https://github.com/${GITHUB_USER}/${name}`;
 
 export const profile = {
